@@ -1,0 +1,5 @@
+variable,% missing,min % by country,max % by country,mean points if missing,mean points if present
+designation,28.8,7 (Germany),35 (Other),87.71,88.75
+region_1,16.3,0 (Australia),100 (Austria),88.25,88.49
+taster_name,20.8,0 (Argentina),45 (Italy),87.81,88.62
+vintage,3.6,1 (Germany),8 (Spain),87.37,88.49

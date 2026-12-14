@@ -1,0 +1,10 @@
+,in-sample mean |SHAP| (section 1),out-of-fold mean |SHAP|,out-of-fold std over folds,in-sample rank,out-of-fold rank
+price,0.934,0.982,0.019,1,1
+winery,0.889,0.862,0.027,2,2
+vintage,0.314,0.327,0.008,3,3
+designation,0.298,0.228,0.013,4,5
+region_1,0.215,0.234,0.007,5,4
+country,0.187,0.191,0.007,6,7
+variety,0.184,0.192,0.008,7,6
+region_2,0.131,0.137,0.002,8,8
+province,0.118,0.124,0.009,9,9

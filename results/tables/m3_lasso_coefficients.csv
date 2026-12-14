@@ -1,0 +1,47 @@
+,0
+log_price,0.9652
+winery,0.8955
+is_non_vintage,-0.7131
+country_Austria,0.5253
+region_2_Napa,-0.4678
+region_1,0.3905
+country_Portugal,0.3868
+region_2_South Coast,-0.3668
+designation,0.3453
+region_2_Finger Lakes,0.3306
+region_2_Central Valley,0.3293
+region_2_Napa-Sonoma,-0.3156
+region_2_California Other,0.3141
+country_Chile,-0.292
+country_Germany,0.2845
+region_2_Sonoma,-0.2782
+country_South Africa,0.2719
+country_US,-0.2548
+wine_age,-0.2387
+region_2_Washington Other,0.2271
+region_2_Willamette Valley,-0.2229
+country_Italy,-0.2176
+has_designation,0.181
+region_2_Sierra Foothills,0.1579
+country_France,-0.1462
+region_2_Central Coast,-0.1369
+region_2_Columbia Valley,0.1264
+log_rel_price_country,0.1213
+country_New Zealand,0.1129
+region_2_Oregon Other,0.1126
+is_blend,0.11
+country_Argentina,-0.088
+variety,0.0797
+country_infrequent_sklearn,-0.0759
+region_2_not_applicable,-0.0539
+country_Australia,0.0279
+province,0.0263
+country_Greece,-0.0199
+price_missing,0.0167
+region_2_available,0.0155
+country_Israel,0.0
+country_Spain,0.0
+region_2_Long Island,-0.0
+region_2_Southern Oregon,-0.0
+region_2_New York Other,0.0
+region_2_North Coast,0.0

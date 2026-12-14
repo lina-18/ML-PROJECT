@@ -1,0 +1,5 @@
+model,PR-AUC,ROC-AUC,F1,RECALL,PRECISION
+Logistic regression (C=10),0.785 ± 0.005,0.857 ± 0.002,0.699 ± 0.003,0.658 ± 0.005,0.744 ± 0.002
+LightGBM classifier (native NaN),0.812 ± 0.004,0.875 ± 0.003,0.728 ± 0.003,0.706 ± 0.005,0.751 ± 0.004
+"Logistic regression (C=10, class_weight=balanced)",0.784 ± 0.005,0.857 ± 0.002,0.722 ± 0.003,0.766 ± 0.004,0.683 ± 0.003
+"LightGBM classifier (native NaN, class_weight=balanced)",0.813 ± 0.005,0.875 ± 0.003,0.742 ± 0.004,0.794 ± 0.009,0.697 ± 0.003

@@ -1,0 +1,20 @@
+model,selected for M7,family,data,MAE,RMSE,R2,Spearman,note
+LightGBM tuned (randomized search),,boosting,full train,1.582 ± 0.010,2.023 ± 0.007,0.573 ± 0.002,0.751 ± 0.001,tuned: CV score slightly optimistic
+LightGBM — nested CV (5 outer / 3 inner),yes,boosting,full train,1.583 ± 0.010,2.023 ± 0.008,0.573 ± 0.002,0.751 ± 0.001,nested CV: unbiased estimate of the tuning procedure
+Stacking (ElasticNet + RF + LightGBM → Ridge),,stacking,full train,1.585 ± 0.010,2.027 ± 0.007,0.571 ± 0.001,,M4 (default settings / small grid)
+LightGBM (price: native NaN),,boosting,full train,1.593 ± 0.009,2.037 ± 0.008,0.566 ± 0.002,,M4 (default settings / small grid)
+"CatBoost, native categoricals (price: native NaN)",,boosting,full train,1.595 ± 0.007,2.034 ± 0.007,0.568 ± 0.003,,M4 (default settings / small grid)
+CatBoost (price: native NaN),,boosting,full train,1.597 ± 0.012,2.038 ± 0.009,0.566 ± 0.002,,M4 (default settings / small grid)
+"Random forest (200 trees, max_features=0.33, min_samples_leaf=1)",,bagging,full train,1.610 ± 0.011,2.059 ± 0.010,0.557 ± 0.003,,M4 (default settings / small grid)
+"Decision tree (pruned, ccp_alpha=0.001)",,single tree,full train,1.709 ± 0.009,,,,M4 (default settings / small grid)
+"SVR RBF (C=100, gamma=0.01) — 20k subsample",,SVM,20k subsample,1.718 ± 0.028,2.184 ± 0.035,0.500 ± 0.007,,M3 (grid search: slightly optimistic)
+"ElasticNet tuned (alpha=0.0017, l1_ratio=0.11)",,linear,full train,1.718 ± 0.007,2.170 ± 0.007,0.508 ± 0.001,0.709 ± 0.002,tuned: CV score slightly optimistic
+Ridge (alpha=100),,linear,full train,1.718 ± 0.007,2.170 ± 0.007,0.508 ± 0.001,,M3 (grid search: slightly optimistic)
+"ElasticNet (alpha=0.001, l1_ratio=0.1)",,linear,full train,1.718 ± 0.007,2.170 ± 0.007,0.508 ± 0.001,,M3 (grid search: slightly optimistic)
+Lasso (alpha=0.0003),,linear,full train,1.718 ± 0.007,2.170 ± 0.007,0.508 ± 0.001,,M3 (grid search: slightly optimistic)
+"k-NN (k=30, manhattan, distance) — 20k subsample",,k-NN,20k subsample,1.735 ± 0.029,2.199 ± 0.038,0.493 ± 0.008,,M3 (grid search: slightly optimistic)
+SVR linear (C=10) — 20k subsample,,SVM,20k subsample,1.793 ± 0.029,2.268 ± 0.038,0.461 ± 0.007,,M3 (grid search: slightly optimistic)
+Ridge (alpha=100) — 20k subsample,,linear,20k subsample,1.795 ± 0.028,2.263 ± 0.036,0.463 ± 0.007,,M3 (grid search: slightly optimistic)
+Decision tree (unpruned),,single tree,full train,2.265 ± 0.009,,,,M4 (default settings / small grid)
+Dummy (median),,baseline,full train,2.515 ± 0.012,3.127 ± 0.011,-0.021 ± 0.001,,M3 (grid search: slightly optimistic)
+Dummy (mean),,baseline,full train,2.538 ± 0.009,3.094 ± 0.010,-0.000 ± 0.000,,M3 (grid search: slightly optimistic)

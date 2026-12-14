@@ -1,0 +1,2 @@
+best single model,MAE best single,MAE stack,improvement (points),threshold = 1 std,folds where stack is better,stack selected
+LightGBM (price: native NaN),1.5932 ± 0.0092,1.5852 ± 0.0096,0.008,0.0092,5/5,False

@@ -1,0 +1,12 @@
+# Data and models are never committed (see CLAUDE.md)
+data/
+models/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+kaggle.json
+*.pyc
+
+# Personal editor / assistant settings
+.vscode/
+.claude/

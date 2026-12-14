@@ -1,0 +1,13 @@
+country,province,variety,winery,price,vintage,points,prediction,anomaly
+Portugal,Port,Port,Taylor Fladgate,300.0,1968.0,95,95.9,0.5105476551517801
+Portugal,Madeira,Bual,Blandy's,230.0,1969.0,98,93.8,0.5062408925827471
+US,California,Red Blend,Kumbaya,9.0,,80,84.2,0.5053831791378482
+US,California,Red Blend,Rare,10.0,,84,84.2,0.5040371275688061
+Portugal,Madeira,Bual,Cossart Gordon,,1995.0,93,91.7,0.5026142091124823
+US,California,Red Blend,Insatiable,13.0,,81,84.7,0.502423710757609
+US,California,Red Blend,Barefoot,7.0,,84,83.9,0.5019017261273534
+US,California,White Blend,Kumbaya,9.0,,85,83.9,0.49997093442570717
+US,California,White Blend,Rare,10.0,,82,84.9,0.4987566569758203
+US,California,White Blend,Cambridge & Sunset,12.0,,82,84.2,0.4984533152172021
+US,California,Champagne Blend,Korbel,12.0,,85,84.5,0.4980493220563876
+US,California,Bordeaux-style Red Blend,Harlan Estate,450.0,2005.0,95,95.2,0.4967797554022983

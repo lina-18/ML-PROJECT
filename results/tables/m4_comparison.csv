@@ -1,0 +1,13 @@
+model,MAE,RMSE,R2,Δ MAE vs Ridge (paired),folds better than Ridge,fit time per fold (s)
+Stacking (ElasticNet + RF + LightGBM → Ridge),1.585 ± 0.010,2.027 ± 0.007,0.571 ± 0.001,-0.133,5/5,
+LightGBM (price: native NaN),1.593 ± 0.009,2.037 ± 0.008,0.566 ± 0.002,-0.125,5/5,8.0
+LightGBM (price: country median) — robustness check,1.594 ± 0.012,2.038 ± 0.009,0.566 ± 0.002,-0.124,5/5,8.0
+CatBoost (price: country median) — robustness check,1.595 ± 0.010,2.036 ± 0.008,0.567 ± 0.002,-0.123,5/5,23.0
+"CatBoost, native categoricals (price: native NaN)",1.595 ± 0.007,2.034 ± 0.007,0.568 ± 0.003,-0.123,5/5,271.2
+CatBoost (price: native NaN),1.597 ± 0.012,2.038 ± 0.009,0.566 ± 0.002,-0.122,5/5,20.6
+"Random forest (200 trees, max_features=0.33, min_samples_leaf=1)",1.610 ± 0.011,2.059 ± 0.010,0.557 ± 0.003,-0.109,5/5,20.9
+"Decision tree (pruned, ccp_alpha=0.001)",1.709 ± 0.009,,,-0.010,5/5,19.1
+"SVR RBF (C=100, gamma=0.01) — 20k subsample — M3",1.718 ± 0.028,2.184 ± 0.035,0.500 ± 0.007,n/a (20k),,80.9
+Ridge (alpha=100) — M3,1.718 ± 0.007,2.170 ± 0.007,0.508 ± 0.001,+0.000,0/5,2.3
+Decision tree (unpruned),2.265 ± 0.009,,,+0.547,0/5,2.6
+Dummy (mean) — M3,2.538 ± 0.009,3.094 ± 0.010,-0.000 ± 0.000,+0.820,0/5,2.6

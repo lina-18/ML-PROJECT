@@ -1,0 +1,13 @@
+cluster,size,share,top terms,mean points,sd points,share ≥ 90,median price,top varieties,top country
+3,7250,0.076,"berry, finish, aromas, flavors, plum, herbal, palate, feels",87.04,3.07,0.224,18.0,"Malbec, Cabernet Sauvignon, Tempranillo",Spain
+8,8356,0.087,"wine, acidity, drink, fruity, crisp, ready, ready drink, character",87.37,2.56,0.208,19.0,"Chardonnay, Rosé, Portuguese White",France
+1,13459,0.14,"flavors, peach, citrus, wine, fruit, white, aromas, finish",87.51,2.96,0.262,20.0,"Chardonnay, Sauvignon Blanc, White Blend",US
+7,8178,0.085,"flavors, dry, blackberry, sweet, wine, tannins, oak, cherries",87.91,3.52,0.346,35.0,"Cabernet Sauvignon, Zinfandel, Pinot Noir",US
+12,6723,0.07,"apple, pear, green, green apple, palate, flavors, aromas, finish",87.97,2.68,0.291,20.0,"Chardonnay, Riesling, Sparkling Blend",US
+11,3054,0.032,"pinot, noir, pinot noir, cherry, flavors, silky, cola, cherries",88.68,3.16,0.409,35.0,"Pinot Noir, Sparkling Blend, Champagne Blend",US
+10,19160,0.2,"fruit, wine, cherry, flavors, black, aromas, finish, spice",88.92,2.93,0.446,32.0,"Pinot Noir, Cabernet Sauvignon, Red Blend",US
+5,6627,0.069,"lemon, lime, palate, nose, grapefruit, finish, dry, fresh",89.0,2.87,0.445,22.0,"Riesling, Chardonnay, Sauvignon Blanc",US
+2,4468,0.047,"cabernet, cabernet sauvignon, sauvignon, merlot, blend, franc, cabernet franc, verdot",89.07,2.89,0.466,35.0,"Red Blend, Bordeaux-style Red Blend, Cabernet Sauvignon",US
+6,4560,0.047,"nose, palate, black, bottling, red, cherry, dried, flavors",89.23,3.25,0.504,35.0,"Pinot Noir, Cabernet Sauvignon, Syrah",US
+4,5083,0.053,"palate, tannins, cherry, alongside, aromas, black, black cherry, palate offers",89.34,2.62,0.431,40.0,"Red Blend, Nebbiolo, Sangiovese",Italy
+9,9098,0.095,"wine, fruits, tannins, wood, drink, rich, aging, ripe",90.15,2.92,0.612,30.0,"Bordeaux-style Red Blend, Portuguese Red, Pinot Noir",France

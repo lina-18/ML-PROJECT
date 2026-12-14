@@ -1,0 +1,10 @@
+,mean |SHAP| (points),share,SHAP rank,M4 permutation rank (RF)
+price,0.934,0.286,1,1
+winery,0.889,0.272,2,2
+vintage,0.314,0.096,3,3
+designation,0.298,0.091,4,5
+region_1,0.215,0.066,5,4
+country,0.187,0.057,6,6
+variety,0.184,0.056,7,8
+region_2,0.131,0.04,8,9
+province,0.118,0.036,9,7

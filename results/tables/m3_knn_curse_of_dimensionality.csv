@@ -1,0 +1,3 @@
+encoding,n_dimensions,median relative contrast,CV MAE
+target,42,24.08,1.735 ± 0.029
+onehot,348,50.17,1.848 ± 0.025

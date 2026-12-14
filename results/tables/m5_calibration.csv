@@ -1,0 +1,5 @@
+model,Brier,Brier skill score,ECE (10 bins),mean predicted p,observed rate
+Logistic regression (C=10),0.1485 ± 0.0012,0.37,0.013,0.381,0.381
+LightGBM classifier (native NaN),0.1385 ± 0.0015,0.413,0.0048,0.382,0.381
+"Logistic regression (C=10, class_weight=balanced)",0.1544 ± 0.0012,0.345,0.0741,0.455,0.381
+"LightGBM classifier (native NaN, class_weight=balanced)",0.1436 ± 0.0015,0.391,0.0604,0.441,0.381

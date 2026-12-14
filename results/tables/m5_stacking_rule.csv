@@ -1,0 +1,2 @@
+selected single model,MAE single,MAE stack (M4),gain of stack (points),threshold = 1 std,folds where stack is better,stack kept
+LightGBM tuned,1.5816 ± 0.0100,1.5852 ± 0.0096,-0.0035,0.01,0/5,False

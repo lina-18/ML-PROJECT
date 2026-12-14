@@ -1,0 +1,5 @@
+test,n,statistic,p_value,effect_size
+Spearman price vs points,89149,rho = 0.615,0.00e+00,rho = 0.615
+Kruskal-Wallis points ~ country (top 10),92109,H = 4326.5 (df=9),0.00e+00,eps2 = 0.0469
+Chi-square country (top10+Other) vs points>=90,96016,chi2 = 2817.6 (df=10),0.00e+00,V = 0.171
+Kruskal-Wallis points ~ taster,76010,H = 7227.8 (df=16),0.00e+00,eps2 = 0.0949
