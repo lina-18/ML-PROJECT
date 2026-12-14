@@ -149,3 +149,14 @@ For the report appendix (AI usage declaration).
 - **Files touched:**
   - `reports/final_report.md`
   - `docs/ai_usage_log.md`
+
+## 2026-12-14 — Git repository and push to GitHub
+- **Tool:** Claude Code (Claude Opus 5.5) in VS Code.
+- **What it did (at the students' request):**
+  - initialised the git repository on branch `main`;
+  - added `.vscode/` and `.claude/` to `.gitignore`;
+  - checked that no data, trained model, token or real taster name is versioned;
+  - committed and pushed to `github.com/lina-18/ML-PROJECT`.
+- **Files touched:**
+  - `.gitignore`
+  - `docs/ai_usage_log.md`
